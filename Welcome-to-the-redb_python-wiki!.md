@@ -1,6 +1,4 @@
-# Welcome to the redb_python wiki!
-
-Pages to be populated:
+## Pages to be populated:
 1. How to use this Wiki (to stay here on the homepage)
 2. Index of Wiki Pages
 3. ID Type Disambiguation, Data Codes, and Field Types
