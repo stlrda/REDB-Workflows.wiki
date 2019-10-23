@@ -1,7 +1,5 @@
 # Welcome to the redb_python wiki!
 
-## 👷 💻 ⛏ (Dan is currently working on this)  
-
 Pages to be populated:
 1. How to use this Wiki (to stay here on the homepage)
 2. Index of Wiki Pages
@@ -14,3 +12,5 @@ Pages to be populated:
 9. ETL Process Tracking and Maps (made by hand for now)
 10. Code to Write vs. Code Completed (mostly tracked in issues)
 11. Other Tasks, Questions, and Notes
+
+### 👷 💻 ⛏ (Dan is currently working on this)  
