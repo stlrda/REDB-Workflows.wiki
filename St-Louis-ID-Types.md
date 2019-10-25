@@ -2,4 +2,4 @@
 
 ![ID Types Explained](https://github.com/stlrda/redb_python/blob/master/reference/images/ID_Types_10-23-19.png?raw=true)
 
-![Owner Codes Explained](https://github.com/stlrda/redb_python/blob/master/reference/wiki_images/OwnerCodes_10-23-19.png?raw=true)
+![Owner Codes Explained](https://github.com/stlrda/redb_python/blob/master/reference/images/OwnerCodes_10-23-19.png?raw=true)
