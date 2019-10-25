@@ -9,7 +9,7 @@
 6. Our Interim Schema (to get things started)
 7. Our full (very large) Target Schema
 8. Source to Target Mapping [STL City -> REDB]
-9. ETL Process Tracking and Maps (made by hand for now)
+9. [ETL Process Tracking and Maps](https://docs.google.com/drawings/d/1amS2_Fw5_O9Inkh9H25raqhn_oCaiPsMeZnnwx2jJGk/edit?usp=sharing) (made by hand for now)
 10. Code to Write vs. Code Completed (mostly tracked in issues)
 11. Other Tasks, Questions, and Notes
 
