@@ -6,7 +6,10 @@ mdbtools has a potentially program breaking bug. This bug has been mentioned in 
 mdbtools GitHub repository (the aforementioned bug is listed at the bottom of mdbtools/mdb-export.txt):
 https://github.com/brianb/mdbtools/blob/master/doc/mdb-export.txt
 
-merge_split_rows:
+
+
+
+# merge_split_rows:
 This function is designed to reform a table row that was split in half when being read using mdbtools's mdb-export.
 mdb-export assumes (so to speak) that each row is being separated by a linebreak / newline. In reality, linebreaks / newlines are sometimes present in the data itself (i.e. a row's field).
 
@@ -18,6 +21,9 @@ In addition to linebreak separating row data into multiple iterations, it also i
 
 The algorithm as of (5/8/2020):
 (WIP)
+
+
+
 
 Another tool that has been essential to this script's functionality. The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows".
 
