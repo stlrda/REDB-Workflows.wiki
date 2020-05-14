@@ -14,7 +14,7 @@ https://github.com/brianb/mdbtools/blob/master/doc/mdb-export.txt
 This function is designed to reform a table row that was split in half when being read using mdbtools's mdb-export.
 mdb-export assumes (so to speak) that each row is being separated by a linebreak / newline. In reality, linebreaks / newlines are sometimes present in the data itself (i.e. a row's field).
 
-With functions such as meza.io's "read_mdb" or our appropriation "generate_rows", each row is returned as a Python Dictionary wherein the key / value pair mirrors the table columns and values, respectively (e.g. { "column1" : "value1", ...} ). In such a case, rows split in halve by a newline is assumed to be a row with fewer columns than normal, this kind of row / dictionary is being referred to as a "broken row".
+With functions such as meza.io's "read_mdb" or our appropriation "generate_rows", each row is returned as a Python Dictionary wherein the key / value pair mirrors the table columns and values, respectively (e.g. { "column1" : "value1", ...} ). In such a case, rows split in halve by a newline will process with fewer columns than normal, this kind of row / dictionary is being referred to as a "broken row".
 
 When the program encounters a broken row, the rest of that row's data is separated into the proceeding iteration. The next iteration can either have the entirety of the broken row's remaining data OR it can be another broken row if another linebreak is present in another field. In such an event, the initial broken row now has data split across multiple iterations.
 
