@@ -26,7 +26,7 @@ The algorithm as of (5/8/2020):
 
 
 # Use of meza
-Another tool that has been essential to this script's functionality. The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows". generate_rows will iterate through the rows in a table one at a time wherein each row is represented by a Python Dictionary.
+The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows". generate_rows will iterate through the rows in a table one at a time wherein each row is represented by a Python Dictionary.
 
 meza:
 https://github.com/reubano/meza/blob/master/meza/io.py
