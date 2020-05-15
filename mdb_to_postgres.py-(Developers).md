@@ -1,4 +1,4 @@
-# Use of mdbtools
+# Use of **mdbtools**
 The script "mdb_to_postgres.py" aims to collect all of the Access databases stored in the S3 bucket and copy their data into the Regional Entity Database's "staging_1" schema. The script will create the staging_1 schema if it doesn't exists.
 
 Because the script will be executed on an Ubuntu operating system and is not inherently capable of interacting with Microsoft's Access files, a third party library "mdbtools" had to be used in order to interact with the Access files.
@@ -10,7 +10,7 @@ https://github.com/brianb/mdbtools/blob/master/doc/mdb-export.txt
 
 
 
-# merge_split_rows:
+# "merge_split_rows"
 This function is designed to reform a table row that was split in half when being read using mdbtools's mdb-export.
 mdb-export assumes (so to speak) that each row is being separated by a linebreak / newline. In reality, linebreaks / newlines are sometimes present in the data itself (i.e. a row's field).
 
@@ -30,7 +30,7 @@ broken row: A Dictionary with fewer keys than column_names (indicating data spli
 Columns = Name, Description, Quote, Game, Playable
 Row = Zer0, His origins and real name are unknown, leaving the character shrouded in mystery., Probability. / A fickle mistress at best. / Please let her be kind., Borderlands 2, Yes
 
-# Use of meza
+# Use of **meza**
 The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows". generate_rows will iterate through the rows in a table one at a time wherein each row is represented by a Python Dictionary.
 
 meza:
