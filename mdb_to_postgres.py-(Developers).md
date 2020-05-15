@@ -28,7 +28,7 @@ broken row: A Dictionary with fewer keys than column_names (indicating data spli
 
 **Example**
 Columns = Name, Description, Quote, Game, Playable
-Row = Zer0, His origins and real name are unknown, leaving the character shrouded in mystery., Probability. / A fickle mistress at best. / Please let her be kind., Borderlands 2, Yes
+Row = Zer0 | His origins and real name are unknown, leaving the character shrouded in mystery.| Probability. / A fickle mistress at best. / Please let her be kind.| Borderlands 2| Yes
 
 # Use of meza
 The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows". generate_rows will iterate through the rows in a table one at a time wherein each row is represented by a Python Dictionary.
