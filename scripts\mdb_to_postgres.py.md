@@ -18,12 +18,17 @@ With functions such as meza.io's "read_mdb" or our appropriation "generate_rows"
 
 When the program encounters a broken row, the rest of that row's data is separated into the proceeding iteration. The next iteration can either have the entirety of the broken row's remaining data OR it can be another broken row (if more than one linebreak is present within the same row). In such an event, the initial broken row now has data split across multiple iterations.
 
-In addition to linebreaks separating row data into multiple iterations, it also introduces a couple oddities in proceeding dictionaries. Firstly, because the columns / keys are always assigned the same order, dictionaries following a broken row will not use the correct keys for their respective values. The first key in every dictionary (including broken rows) will always be the first column in the table. With that being said, the first value found in a dictionary following a broken row is actually data that belongs to the value in the broken row that had the instance of the newline. The first value following the broken row, should be concatenated with the last value in the broken row. Each following value should then be assigned to any of the keys that are missing in the broken row.
+In addition to linebreaks separating row data into multiple iterations, it also introduces a couple oddities in proceeding dictionaries. Firstly, because the columns / keys are always assigned the same order, dictionaries following a broken row will not use the correct keys for their respective values. The first key in every dictionary (including broken rows) will always be the first column in the table. With that being said, the first value found in a dictionary following a broken row is actually data that belongs to the value in the broken row that had the instance of the newline. The first value in a dictionary that follows a broken row should be concatenated with the last value in the broken row. Each following value should then be assigned to any of the keys that are missing in the broken row.
 
 The algorithm as of (5/8/2020):
-(WIP)
 
+Two parameters (column_names, broken_row)
+column_names: a List of column names from current table in its original order when being read left to right
+broken row: A Dictionary with fewer keys than column_names (indicating data split by linebreak)
 
+**Example**
+Columns = Name, Description, Quote, Game, Playable
+Row = Zer0, His origins and real name are unknown, leaving the character shrouded in mystery., Probability. / A fickle mistress at best. / Please let her be kind., Borderlands 2, Yes
 
 # Use of meza
 The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows". generate_rows will iterate through the rows in a table one at a time wherein each row is represented by a Python Dictionary.
