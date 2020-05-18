@@ -2,7 +2,7 @@
 As of 5/18/2020, all of our data is being retrieved from https://www.stlouis-mo.gov/data/
 
 Specifics of each dataset can be found at the following path:\
-**"REDB-Workflows/resources/redb_source_databases_sample.csv"**
+**"REDB-Workflows/resources/redb_source_databases_all-info.csv"**
 
 Dataset information can also be accessed directly by visiting the link below:
 https://github.com/stlrda/REDB-Workflows/blob/master/resources/redb_source_databases_all-info.csv
