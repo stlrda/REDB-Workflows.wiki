@@ -37,7 +37,7 @@ The script's logic will not call the "merge_split_rows" function because the num
 `....current_row = merge_split_rows(column_names, current_row) # will not execute`
 
 ### Case 1 (Broken row, split into two Dictionaries by newline):
-In this example, the newline is found in the field "Description". Notice how the data for "Description" was split in half and the remaining data exists in the following Dictionary. Because each of the Dictionaries are always assigned their respective keys in the same order, the values no longer reflect their appropriate columns. "merge_split_rows" disregards the keys in any Dictionary following a broken row and instead reassigns values relative to the order in which they are processed (after concatenating the first value in the following Dictionary with the broken row's last value). Also notice that the remaining half of the string for "Description" has an additional trailing double quote. "merge_split_rows" removes said trailing double quote.
+
 
     { "Name" : "Zer0",
     "Description" : "His origins and real name are unknown,"
@@ -49,7 +49,50 @@ In this example, the newline is found in the field "Description". Notice how the
     "Game" : True
     }
 
+In this example, the newline is found in the field "Description", however because the newline isn't being appropriately treated as data, it is omitted from the string. The data for "Description" was split in half on the newline and the remaining data exists in the following Dictionary.
 
+Because each of the Dictionaries are always assigned their respective keys in the same order, the values no longer reflect their appropriate columns. "merge_split_rows" disregards the keys in any Dictionary following a broken row and instead reassigns values relative to the order in which they are processed (after concatenating the first value in the following Dictionary with the broken row's last value).
+
+    """
+    The code snippets below are restructured for clarity and is not the actual algorithm.
+    """
+
+    `# Start with a fresh Dictionary.`
+    `pending_row = {}`
+
+    `# Assign columns to be added to fresh row.`
+    `# Column names are added in the correct order.`
+    `pending_columns = column_names.copy()`
+
+    `# Add all of the columns and values already present in broken row to pending row.`
+    `for key, value in broken_row.items():`
+        `pending_column = pending_columns.pop(0)`
+        `pending_row[pending_column] = value`
+
+    `# The last column present in broken row is the row with the newline.`
+    `column_with_newline = pending_column`
+    
+    `# The following Dictionary.  `
+    `next_row = next(row)`
+   
+    `# Creates a List of all the values in the next Dictionary.`
+    `next_row_values = list(next_row.values())`
+    
+    `# The first value in the next row was the field split in half by the newline.`
+    `next_line = next_row_values.pop(0)`
+
+    `# Because the newline is omitted from the string, add the newline back in before concatenating with field.`
+    `pending_row[column_with_newline] += ("\n" + next_line)`
+
+    `# For the remaining values, add the next pending column and current value to pending row.`
+    `for value in next_row_values:`
+        `pending_column = pending_columns.pop(0)`
+        `pending_row[pending_column] = value`
+
+Notice that the remaining half of the string for "Description" has an additional trailing double quote. "merge_split_rows" removes said trailing double quote.
+
+    `# Removes trailing double quote from broken field.`
+    `pending_row[column_with_newline] = pending_row[column_with_newline][0:-1]`
 
 ### Case 2 (Broken row, split into multiple Dictionaries by two, back-to-back newlines):
 In this example, two newlines occur one immediately after the other (e.g. "\n\n"). In this case, the Dictionary following the newline will be empty. "merge_split_rows" assigns a replacement key/value pair for the empty Dictionary (the first column as the key and a replacement newline string ("\n") as the value). Replacing the missing key/value allows the data to persist in its original form throughout the program.
