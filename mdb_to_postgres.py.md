@@ -12,7 +12,7 @@ https://github.com/brianb/mdbtools/blob/master/doc/mdb-export.txt
 The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows". generate_rows will iterate through the rows in a table one at a time wherein each row is represented by a Python Dictionary.
 
 meza:
-https://github.com/reubano/meza/blob/master/meza/io.py
+https://github.com/reubano/meza/blob/master/meza/io.py<br/>
 generate_rows: https://github.com/stlrda/REDB-Workflows/blob/master/scripts/mdb_to_postgres.py
 
 # "merge_split_rows"
