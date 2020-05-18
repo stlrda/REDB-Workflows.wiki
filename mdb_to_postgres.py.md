@@ -20,8 +20,13 @@ When the program encounters a broken row, the rest of that row's data is separat
 
 In addition to linebreaks separating row data into multiple iterations, it also introduces a couple oddities in proceeding dictionaries. Firstly, because the columns / keys are always assigned the same order, dictionaries following a broken row will not use the correct keys for their respective values. The first key in every dictionary (including broken rows) will always be the first column in the table. With that being said, the first value found in a dictionary following a broken row is actually data that belongs to the value in the broken row that had the instance of the newline. The first value in a dictionary that follows a broken row should be concatenated with the last value in the broken row. Each following value should then be assigned to any of the keys that are missing in the broken row.
 
-The algorithm as of (5/8/2020):
-(WIP)
+### Case 0 (A row that is not broken):
+    { "Name" : "Zer0",
+  "Description" : "His origins and real name are unknown, leaving the character shrouded in mystery.",
+  "Quote" : "Probability. / A fickle mistress at best. / Please let her be kind.",
+  "Game" : "Borderlands 2",
+  "Playable" : True
+    }
 
 
 # Use of meza
