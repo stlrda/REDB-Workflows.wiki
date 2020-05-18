@@ -28,6 +28,17 @@ In addition to linebreaks separating row data into multiple iterations, it also 
     "Playable" : True
     }
 
+### Case 1 (Broken row split into two Dictionaries by newline):
+    { "Name" : "Zer0",
+    "Description" : "His origins and real name are unknown,\n
+    }
+
+    { "Name" : leaving the character shrouded in mystery.",
+    "Description" : "Probability. / A fickle mistress at best. / Please let her be kind.",
+    "Quote" : "Borderlands 2",
+    "Game" : True
+    }
+
 
 # Use of meza
 The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows". generate_rows will iterate through the rows in a table one at a time wherein each row is represented by a Python Dictionary.
