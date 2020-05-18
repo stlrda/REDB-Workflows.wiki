@@ -67,7 +67,7 @@ In this example, two newlines occur one immediately after the other (e.g. "\n\n"
     "Description" : "His origins and real name are unknown,\n"
     }
 
-    { "Name" : "\n" }
+    { }
 
     { "Name" : "leaving the character\n" }
 
@@ -83,7 +83,7 @@ In this example, two newlines occur one immediately after the other (e.g. "\n\n"
     "Description" : "His origins and real name are unknown,\n"
     }
 
-    { "Name" : "\n" }
+    { }
 
     { "Name" : "leaving the character\n" }
 
