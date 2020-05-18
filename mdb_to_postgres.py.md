@@ -32,12 +32,15 @@ In addition to linebreaks separating row data into multiple Dictionaries, it als
     "Game" : "Borderlands 2",
     "Playable" : True
     }
+The script's logic will not call the "merge_split_rows" function because the number of keys present match the number of columns in the table:<br/>
+`if len(current_row.keys()) < column_count: # evaluates to False`<br/>
+`....current_row = merge_split_rows(column_names, current_row) # will not execute`
 
 ### Case 1 (Broken row, split into two Dictionaries by newline):
 In this example, the newline is found in the field "Description". Notice how the data for "Description" was split in half and the remaining data exists in the following Dictionary. Because each of the Dictionaries are always assigned their respective keys in the same order, the values no longer reflect their appropriate columns. "merge_split_rows" disregards the keys in any Dictionary following a broken row and instead reassigns values relative to the order in which they are processed (after concatenating the first value in the following Dictionary with the broken row's last value). Also notice that the remaining half of the string for "Description" has an additional trailing double quote. "merge_split_rows" removes said trailing double quote.
 
     { "Name" : "Zer0",
-    "Description" : "His origins and real name are unknown,\n"
+    "Description" : "His origins and real name are unknown,"
     }
 
     { "Name" : "leaving the character shrouded in mystery."",
@@ -46,11 +49,13 @@ In this example, the newline is found in the field "Description". Notice how the
     "Game" : True
     }
 
+
+
 ### Case 2 (Broken row, split into multiple Dictionaries by two, back-to-back newlines):
-In this example, two newlines occur one immediately after the other (e.g. "\n\n"). In this case, the Dictionary following the newline will be empty. "merge_split_rows" assigns a replacement key/value pair for the empty Dictionary (the first column as the key and a replacement newline string ("\n") as the value). Because of the way "merge_split_rows" works, the replacement of they key/value ensures that the back-to-back newlines remain intact throughout the rest of the "merge_split_rows" algorithm thus allowing the data to persist in its original form.
+In this example, two newlines occur one immediately after the other (e.g. "\n\n"). In this case, the Dictionary following the newline will be empty. "merge_split_rows" assigns a replacement key/value pair for the empty Dictionary (the first column as the key and a replacement newline string ("\n") as the value). Replacing the missing key/value allows the data to persist in its original form throughout the program.
 
     { "Name" : "Zer0",
-    "Description" : "His origins and real name are unknown,\n"
+    "Description" : "His origins and real name are unknown,"
     }
 
     { }
@@ -60,16 +65,20 @@ In this example, two newlines occur one immediately after the other (e.g. "\n\n"
     "Quote" : "Borderlands 2",
     "Game" : True
     }
+
+Snippet of replacing key/value:<br/>
+`if len(next_row.keys()) == 0:`<br/>
+`....next_row = {column_names[0] : "\n"}`
 
 ### Case 3 (Broken row, split into multiple Dictionaries by multiple newlines in the same field):
 
     { "Name" : "Zer0",
-    "Description" : "His origins and real name are unknown,\n"
+    "Description" : "His origins and real name are unknown,"
     }
 
     { }
 
-    { "Name" : "leaving the character\n" }
+    { "Name" : "leaving the character" }
 
     { "Name" : "shrouded in mystery."",
     "Description" : "Probability. / A fickle mistress at best. / Please let her be kind.",
@@ -80,18 +89,18 @@ In this example, two newlines occur one immediately after the other (e.g. "\n\n"
 ### Case 4 (Broken row, split into multiple Dictionaries by multiple newlines in different fields):
 
     { "Name" : "Zer0",
-    "Description" : "His origins and real name are unknown,\n"
+    "Description" : "His origins and real name are unknown,"
     }
 
     { }
 
-    { "Name" : "leaving the character\n" }
+    { "Name" : "leaving the character" }
 
     { "Name" : "shrouded in mystery."",
-    "Description" : "Probability.\n"
+    "Description" : "Probability."
     }
 
-    { "Name" : "/ A fickle mistress at best.\n"
+    { "Name" : "/ A fickle mistress at best."
 
     { "Name" : "/ Please let her be kind.",
     "Description" : "Borderlands 2",
