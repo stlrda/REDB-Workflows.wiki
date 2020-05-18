@@ -47,12 +47,13 @@ In this example, the newline is found in the field "Description". Notice how the
     }
 
 ### Case 2 (Broken row, split into multiple Dictionaries by two, back-to-back newlines):
+In this example, two newlines occur one immediately after the other (e.g. "\n\n"). In this case, the Dictionary following the newline will be empty. "merge_split_rows" assigns a replacement key/value pair for the empty Dictionary (the first column as the key and a replacement newline string ("\n") as the value. Because of the way "merge_split_rows" works, the replacement of they key/value ensures that the back-to-back newlines remain intact throughout the rest of the "merge_split_rows" algorithm thus allowing the data to persist in its original form.
 
     { "Name" : "Zer0",
     "Description" : "His origins and real name are unknown,\n"
     }
 
-    { "Name" : "\n" }
+    { }
 
     { "Name" : "leaving the character shrouded in mystery."",
     "Description" : "Probability. / A fickle mistress at best. / Please let her be kind.",
