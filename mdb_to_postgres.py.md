@@ -8,6 +8,11 @@ mdbtools GitHub repository (the aforementioned bug is listed at the bottom of md
 https://github.com/brianb/mdbtools/blob/master/doc/mdb-export.txt
 
 
+# Use of meza
+The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows". generate_rows will iterate through the rows in a table one at a time wherein each row is represented by a Python Dictionary.
+
+meza:
+https://github.com/reubano/meza/blob/master/meza/io.py
 
 
 # "merge_split_rows"
@@ -86,9 +91,3 @@ In this example, the newline is found in the field "Description". Notice how the
     "Quote" : "Borderlands 2",
     "Game" : True
     }
-
-# Use of meza
-The library "meza" was used to streamline the process of using mdbtools. As of (5/8/2020), however, the full library isn't being installed. Instead, one of meza's functions (read_mdb) has been appropriated as "generate_rows". generate_rows will iterate through the rows in a table one at a time wherein each row is represented by a Python Dictionary.
-
-meza:
-https://github.com/reubano/meza/blob/master/meza/io.py
