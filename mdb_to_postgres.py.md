@@ -88,7 +88,12 @@ In this example, two newlines occur one immediately after the other (e.g. "\n\n"
     { "Name" : "leaving the character\n" }
 
     { "Name" : "shrouded in mystery."",
-    "Description" : "Probability. / A fickle mistress at best. / Please let her be kind.",
-    "Quote" : "Borderlands 2",
-    "Game" : True
+    "Description" : "Probability.\n"
+    }
+
+    { "Name" : "/ A fickle mistress at best.\n"
+
+    { "Name" : "/ Please let her be kind.",
+    "Description" : "Borderlands 2",
+    "Quote" : True
     }
