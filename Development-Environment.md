@@ -11,17 +11,6 @@ Below, you will find further details as to how each element of the development e
 
     Scheduling DAGS
 
-## RDS
-
-## S3
-
-## Ec2
 
 ## Admin Tools
-
-Airflow Cluster 1 worker (Ubuntu, CPU, RAM)
-
-Regional Entity Database Amazon Aurora PostGreSQL (Instances, CPU, RAM, Writers, Readers)
-
-S3 Bucket
 
