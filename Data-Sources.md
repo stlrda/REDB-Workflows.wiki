@@ -1,5 +1,6 @@
 ### Where we're getting the data from:
-As of 5/18/2020, all of our data is being retrieved from https://www.stlouis-mo.gov/data/\
+As of 5/18/2020, all of our data is being retrieved from https://www.stlouis-mo.gov/data/
+
 We reference this source in a .csv in this project/repository at the following path:
 REDB-Workflows/resources/redb_source_databases_sample.csv
 
