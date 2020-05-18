@@ -28,8 +28,8 @@ In addition to linebreaks separating row data into multiple iterations, it also 
     "Playable" : True
     }
 
-### Case 1 (Broken row split into two Dictionaries by newline):
-In this example, the newline is found in the field "Description". Notice how the data for "Description" was split in half and the remaining data exists in the following Dictionary. Also notice that the remaining half of the string for "Description" is assigned to the first key ("Name") in the following Dictionary, but it has an additional trailing double quote. Said quote should be removed in the "merge_split_rows" algorithm.
+### Case 1 (Broken row, split into two Dictionaries by newline):
+In this example, the newline is found in the field "Description". Notice how the data for "Description" was split in half and the remaining data exists in the following Dictionary. Because each of the Dictionaries are always assigned their respective keys in the same order, the values no longer reflect their appropriate columns. The algorithm disregards the keys in any Dictionary following a broken row and instead assigns values relative to the order in which they are processed after concatenating the first value into the broken row's last value. Also notice that the remaining half of the string for "Description" has an additional trailing double quote. Said quote should be removed in the "merge_split_rows" algorithm.
 
     { "Name" : "Zer0",
     "Description" : "His origins and real name are unknown,\n"
