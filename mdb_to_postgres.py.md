@@ -13,7 +13,7 @@ The library "meza" was used to streamline the process of using mdbtools. As of (
 
 meza:
 https://github.com/reubano/meza/blob/master/meza/io.py
-
+generate_rows: https://github.com/stlrda/REDB-Workflows/blob/master/scripts/mdb_to_postgres.py
 
 # "merge_split_rows"
 This function is designed to reform a table row that was split in half when being read using mdbtools's mdb-export.
