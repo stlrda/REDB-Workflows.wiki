@@ -129,6 +129,20 @@ Snippet of replacing key/value:<br/>
     "Game" : True
     }
 
+In order for "merge_split_rows" to handle an indefinite amount of newlines, in which case it should be indefinitely repeating the process of concatenating the first value in the next Dictionary with the last value in the current Dictionary / broken row, "merge_split_rows" uses recursion:
+
+    # If all columns have not been added to pending row,
+    # execute merge function again with pending row as broken row argument.
+    if len(pending_columns) != 0:
+        return merge_split_rows(column_names, pending_row)
+    else:
+        # Removes trailing double quote from broken field.
+        pending_row[column_with_newline] = pending_row[column_with_newline][0:-1]
+
+        print(f"Fixed row:\n {pending_row}")
+
+        return pending_row
+
 ### Case 4 (Broken row, split into multiple Dictionaries by multiple newlines in different fields):
 
     { "Name" : "Zer0",
@@ -149,3 +163,5 @@ Snippet of replacing key/value:<br/>
     "Description" : "Borderlands 2",
     "Quote" : True
     }
+
+This is perhaps the most extreme edge case. However, the current solution encapsulates this one as well.
