@@ -22,10 +22,10 @@ In addition to linebreaks separating row data into multiple iterations, it also 
 
 ### Case 0 (A row that is not broken):
     { "Name" : "Zer0",
-  "Description" : "His origins and real name are unknown, leaving the character shrouded in mystery.",
-  "Quote" : "Probability. / A fickle mistress at best. / Please let her be kind.",
-  "Game" : "Borderlands 2",
-  "Playable" : True
+    "Description" : "His origins and real name are unknown, leaving the character shrouded in mystery.",
+    "Quote" : "Probability. / A fickle mistress at best. / Please let her be kind.",
+    "Game" : "Borderlands 2",
+    "Playable" : True
     }
 
 
