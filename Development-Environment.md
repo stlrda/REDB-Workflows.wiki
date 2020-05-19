@@ -6,11 +6,18 @@ Note:\
 Below, you will find further details as to how Docker and Airflow have been set up and/or used.
 
 ## Docker / Airflow
-    Creating volumes
 
-    Relaunching Airflow after shutdown
+The link below will take you to a tutorial on Airflow in Docker. Our setup follows these steps closely:\
+[Getting Started with Airflow using Docker](https://towardsdatascience.com/getting-started-with-airflow-using-docker-cd8b44dbff98)
 
-    Scheduling DAGS
+In summary, running the command below will create an Airflow container in your Docker environment in which all of the contents of the directory where you ran the command is linked to the path specified after the colon in your Docker container:<br/>
+
+`docker run -d -p 8080:8080 -u root -v {local directory}:{directory inside container} --name webserver  puckel/docker-airflow:latest webserver`
+
+
+### Relaunching Airflow after shutdown
+
+### Scheduling DAGS
 
 
 ## Admin Tools
