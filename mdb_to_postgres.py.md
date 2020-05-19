@@ -16,7 +16,7 @@ https://github.com/reubano/meza/blob/master/meza/io.py<br/>
 generate_rows: https://github.com/stlrda/REDB-Workflows/blob/master/scripts/mdb_to_postgres.py
 
 # RAM Considerations
-The script is broken up into a few key functions. Principal among them being "initialize_csv" and "append_csv". Both functions write batches of data to a csv that is then used to copy data into the database. These functions are written in such a way that the amount of data being used by RAM is variable and thus can be minimized to suit limited capacities.
+The script is broken up into a few key functions, principal among them being "initialize_csv" and "append_csv". Both functions write batches of data to a csv that is then used to copy data into the database. These functions are written in such a way that the amount of data being used by RAM is variable and thus can be minimized to suit limited capacities.
 Call the function with smaller batches (via the "limit" argument) to experiment with RAM usage:<br/>
 
 `initialize_csv(table, columns, limit=50_000)`
