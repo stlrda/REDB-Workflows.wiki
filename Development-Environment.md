@@ -44,7 +44,7 @@ In summary, running the command below will create an Airflow container in your D
 `docker run -d -p 8080:8080 -u root -v {local directory}:{directory inside container} --name webserver  puckel/docker-airflow:latest webserver`
 
 **Note:** We were using **Docker Engine v19.03.8** on a **Windows 10 Pro** machine.<br/>
-**Note:** If running your Docker commands from GitBash, you may experience path issues with the above command. In our experience, GitBash has its own way of interpreting Windows paths. We've encountered two possible solutions. When referencing your local machine in the above Docker command, either use `/$(pwd)` or use a path with the following format: `c:/Users/you/place/Regional-Data-Exchange/REDB` (the key being the lowercase "c" at the beginning and forward slashes as opposed to backslashes).
+**Note:** If running your Docker commands from GitBash, you may experience path issues with the above command. In our experience, GitBash has its own way of interpreting Windows paths. We've encountered two possible solutions. When referencing your local machine in the above Docker command, either use `/$(pwd)` or use a path with the following format: `c:/Users/you/place/Regional-Data-Exchange/REDB` (the key being the lowercase "c" and the ":" at the beginning and forward slashes as opposed to backslashes).
 
 ### Relaunching Airflow after shutdown
 A new fernet key is generated each time your Airflow container is restarted. This renders anything that was encrypted using the previous fernet key undecryptable. To remedy this, you'll have to recreate anything that used the previous fernet key, a prime example being any Airflow "connections".
