@@ -51,6 +51,3 @@ A new fernet key is generated each time your Airflow container is restarted. Thi
 
 ### Scheduling DAGS
 
-
-## Admin Tools
-
