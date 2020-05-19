@@ -26,8 +26,11 @@ usr
                     sql
                     resources
 </pre>
-Project files in local Windows machine: `c:/Users/tim0416/Documents/Regional-Data-Exchange/REDB-Workflows`\
-Project files in Ubuntu container or Ec2: `/usr/local/airflow/dags/redb`
+Project files in local Windows machine:<br/>`
+c:/Users/tim0416/Documents/Regional-Data-Exchange/REDB-Workflows`<br/>
+
+Project files in Ubuntu container or Ec2:<br/>
+ `/usr/local/airflow/dags/redb`
 
 Below, you will find further details as to how Docker and Airflow have been set up and/or used.
 
