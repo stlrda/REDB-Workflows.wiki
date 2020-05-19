@@ -1,4 +1,4 @@
-**Each wiki page can be found below or on the right panel.**
+**Each wiki page can be found below or on the "Pages" panel on the right.**
 
 Data Sources<br/>
 https://github.com/stlrda/REDB-Workflows/wiki/Data-Sources
