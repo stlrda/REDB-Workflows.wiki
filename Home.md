@@ -1,5 +1,8 @@
 **Each wiki page can be found below or on the "Pages" panel on the right.**
 
+DAGs<br/>
+https://github.com/stlrda/REDB-Workflows/wiki/DAGs
+
 Data Sources<br/>
 https://github.com/stlrda/REDB-Workflows/wiki/Data-Sources
 
