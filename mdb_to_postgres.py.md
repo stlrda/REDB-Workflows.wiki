@@ -135,7 +135,7 @@ Snippet of replacing key/value:<br/>
     "Game" : True
     }
 
-In order for "merge_split_rows" to handle an indefinite amount of newlines, in which case it should be indefinitely repeating the process of concatenating the first value in the next Dictionary with the last value in the current Dictionary / broken row, "merge_split_rows" uses recursion:
+In order for "merge_split_rows" to handle an indefinite amount of newlines "merge_split_rows" uses recursion:
 
     # If all columns have not been added to pending row,
     # execute merge function again with pending row as broken row argument.
