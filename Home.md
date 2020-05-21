@@ -1,5 +1,8 @@
 **Each wiki page can be found below or on the "Pages" panel on the right.**
 
+Airflow Best Practices<br/>
+https://github.com/stlrda/REDB-Workflows/wiki/Airflow-Best-Practices
+
 DAGs<br/>
 https://github.com/stlrda/REDB-Workflows/wiki/DAGs
 
