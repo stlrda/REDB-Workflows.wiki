@@ -57,7 +57,7 @@ The script's logic will not call the "merge_split_rows" function because the num
 
 In this example, the newline is found in the field "Description", however because the newline isn't being appropriately treated as data, it is omitted from the string. The data for "Description" was split in half on the newline and the remaining data exists in the following Dictionary.
 
-Because each of the Dictionaries are always assigned their respective keys in the same order, the values no longer reflect their appropriate columns. "merge_split_rows" disregards the keys in any Dictionary following a broken row and instead reassigns values relative to the order in which they are processed (after concatenating the first value in the following Dictionary with the broken row's last value).
+Because each of the Dictionaries are always assigned their respective keys in the same order, the values no longer reflect their appropriate columns. "merge_split_rows" disregards the keys in any Dictionary following a broken row and instead reassigns values relative to the order in which they are processed (after concatenation).
 
     """
     The code snippets below are restructured for clarity and is not the actual algorithm.
@@ -95,7 +95,7 @@ Because each of the Dictionaries are always assigned their respective keys in th
         `pending_column = pending_columns.pop(0)`
         `pending_row[pending_column] = value`
 
-Notice that the remaining half of the string for "Description" has an additional trailing double quote. "merge_split_rows" removes said trailing double quote.
+The remaining half of the string for "Description" has an additional trailing double quote. "merge_split_rows" removes said trailing double quote.
 
     `# Removes trailing double quote from broken field.`
     `pending_row[column_with_newline] = pending_row[column_with_newline][0:-1]`
