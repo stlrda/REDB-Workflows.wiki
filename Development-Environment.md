@@ -52,5 +52,3 @@ Check out Docker's "volume" documentation for more details: https://docs.docker.
 ### Relaunching Airflow after shutdown
 A new fernet key is generated each time your Airflow container is restarted. This renders anything that was encrypted using the previous fernet key undecryptable. To remedy this, you'll have to recreate anything that used the previous fernet key, a prime example being any Airflow "connections".
 
-### Scheduling DAGS
-
