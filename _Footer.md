@@ -20,4 +20,4 @@ Kevin Burgess
 
 Theodore Moreland
 
-Seth Brummond
+Seth Brummund
