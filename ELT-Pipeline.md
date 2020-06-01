@@ -10,5 +10,5 @@ The ELT Pipeline features seven key stages:
 7. Update "Core (History)" and "Core" schemas
 
 Below is an image that portrays the entirety of the ELT pipeline. 
-
+![](https://github.com/stlrda/REDB-Workflows/blob/theo/development/REDB%20-%20Data%20Pipeline%20Overview.png)
 
