@@ -24,13 +24,11 @@ Any parcels that exists in "staging_2", but do not exists in "staging_1" are add
 ## Below is an image that portrays the entirety of the ELT pipeline.
 <img src="https://github.com/stlrda/REDB-Workflows/blob/theo/development/REDB%20-%20Data%20Pipeline%20Overview.png" height="350">
 
-### Gather public data
+### Gather, decompress, and upload public data into S3 bucket
+Datasets are downloaded, decompressed, and uploaded by one Python script "transfer_to_s3.py"<br/>
+https://github.com/stlrda/REDB-Workflows/blob/master/scripts/transfer_to_s3.py
 
-
-### Decompress public data
-
-
-### Upload public data into S3 bucket
+The datasets being retrieved are listed @ https://github.com/stlrda/REDB-Workflows/blob/master/resources/redb_source_databases_all-info.csv
 
 
 ### Copy data from S3 bucket into REDB's "staging_1" schema
