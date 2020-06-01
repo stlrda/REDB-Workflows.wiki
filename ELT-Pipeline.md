@@ -1,6 +1,6 @@
 **The data pipeline for the Regional Entity Database involves various resources and transformation stages. This wiki page provides an overview of said resources and stages.**
 
-The ELT Pipeline features ten key stages:
+### The ELT Pipeline features ten key stages:
 1. Gather public data.
 
 2. Decompress public data.
@@ -21,7 +21,7 @@ Any parcels that exists in "staging_2", but do not exists in "staging_1" are add
 
 10. Repeat steps 1-9 on a weekly (tentative) schedule.
 
-Below is an image that portrays the entirety of the ELT pipeline.
+## Below is an image that portrays the entirety of the ELT pipeline.
 <img src="https://github.com/stlrda/REDB-Workflows/blob/theo/development/REDB%20-%20Data%20Pipeline%20Overview.png" height="400">
 
 ### Gather public data
