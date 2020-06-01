@@ -21,8 +21,8 @@ Any parcels that exists in "staging_2", but do not exists in "staging_1" are add
 
 10. Repeat steps 1-9 on a weekly (tentative) schedule.
 
-Below is an image that portrays the entirety of the ELT pipeline. 
-![](https://github.com/stlrda/REDB-Workflows/blob/theo/development/REDB%20-%20Data%20Pipeline%20Overview.png?s=2000)
+Below is an image that portrays the entirety of the ELT pipeline.
+<img src="https://github.com/stlrda/REDB-Workflows/blob/theo/development/REDB%20-%20Data%20Pipeline%20Overview.png" height="420">
 
 ### Gather public data
 
