@@ -1,25 +1,22 @@
 **The data pipeline for the Regional Entity Database involves various resources and transformation stages. This wiki page provides an overview of said resources and stages.**
 
-### The ELT Pipeline features ten key stages:
-1. Gather public data.
+### The ELT Pipeline features eight key stages:
+1. Gather, decompress, and upload public data into S3 bucket (a.k.a. "Airflow_Workbucket")
 
-2. Decompress public data.
+2. Copy data from S3 bucket into REDB's "staging_1" schema.
 
-3. Upload public data into S3 bucket ("Airflow_Workbucket").
-
-4. Copy data from S3 bucket into REDB's "staging_1" schema.
-
-5. Compare parcels between "staging_1" schema and "staging_2" schema.
+3. Compare parcels between "staging_1" schema and "staging_2" schema.
 Any parcels that exists in "staging_2", but do not exists in "staging_1" are added to the "staging_2.dead_parcels" table.
-6. "staging_2" then becomes an exact copy of "staging_1".
 
-7. The data in "staging_2" is then transferred into "Core (Current)" schema, undergoing any necessary transformations.
+4. "staging_2" then becomes an exact copy of "staging_1".
 
-8. Tables in "Core (History)" schema are updated with tables from "Core (Current)" schema via appending new data.
+5. The data in "staging_2" is then transferred into "Core (Current)" schema, undergoing any necessary transformations.
 
-9. "current" and "dead" flags are updated in "Core (History)" schema based on "staging_2.dead_parcels".
+6. Tables in "Core (History)" schema are updated with tables from "Core (Current)" schema via appending new data.
 
-10. Repeat steps 1-9 on a weekly (tentative) schedule.
+7. "current" and "dead" flags are updated in "Core (History)" schema based on "staging_2.dead_parcels".
+
+8. Repeat steps 1-7 on a weekly (tentative) schedule.
 
 ## Below is an image that portrays the entirety of the ELT pipeline.
 <img src="https://github.com/stlrda/REDB-Workflows/blob/theo/development/REDB%20-%20Data%20Pipeline%20Overview.png" height="350">
