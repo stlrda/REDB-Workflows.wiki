@@ -38,6 +38,7 @@ The datasets being retrieved are listed @ https://github.com/stlrda/REDB-Workflo
 
 
 ### Data in "staging_2" is then transferred into "Core (Current)"
+Details on the transformations performed when transferring data from staging_2 to core can be found in the comments of the sql code located in https://github.com/stlrda/REDB-Workflows/tree/master/sql/inserts 
 
 
 ### Tables in "Core (History)" are updated with tables from "Core (Current)"
