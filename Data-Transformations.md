@@ -4,3 +4,5 @@ All data transformations made before populating the Regional Entity Database can
 
 Alternatively, you can access all of the SQL scripts used by visiting the following URL:
 https://github.com/stlrda/REDB-Workflows/tree/master/sql/inserts
+
+Details about how each script preforms its transformations can be found in the code comments. 
