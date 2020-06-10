@@ -10,11 +10,11 @@ Any parcels that exists in "staging_2", but do not exists in "staging_1" are add
 
 4. "staging_2" then becomes an exact copy of "staging_1".
 
-5. The data in "staging_2" is then transferred into "Core (Current)" schema, undergoing any necessary transformations.
+5. New data from "staging_2" is then appended onto "Core (History)" schema, undergoing any necessary transformations.
 
-6. Tables in "Core (History)" schema are updated with tables from "Core (Current)" schema via appending new data.
+6. "current" and "dead" flags are updated in "Core (History)" schema based on "staging_2.dead_parcels".
 
-7. "current" and "dead" flags are updated in "Core (History)" schema based on "staging_2.dead_parcels".
+7. Data from "Core (History)" with the "current_flag" set to true is then reflected in the "Core (Current)" schema. 
 
 8. Repeat steps 1-7 on a weekly (tentative) schedule.
 
@@ -37,11 +37,13 @@ The datasets being retrieved are listed @ https://github.com/stlrda/REDB-Workflo
 ### "staging_2" then becomes an exact copy of "staging_1"
 
 
-### Data in "staging_2" is then transferred into "Core (Current)"
+### Data in "staging_2" is then appended onto "Core (History)"
 Details on the transformations performed when transferring data from staging_2 to core can be found in the comments of the sql code located in https://github.com/stlrda/REDB-Workflows/tree/master/sql/inserts 
 
 
-### Tables in "Core (History)" are updated with tables from "Core (Current)"
-
-
 ### "current" and "dead" flags are updated in "Core (History)"
+
+
+### Tables in "Core (Current)" are updated with tables from "Core (History)"
+
+
