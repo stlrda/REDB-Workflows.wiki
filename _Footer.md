@@ -54,4 +54,4 @@ GitHub: https://github.com/theodoremoreland
 ### Seth Brummund
 Affiliation: Daugherty Business Solutions<br/>
 LinkedIn: https://www.linkedin.com/in/seth-brummund-3a5558189/<br/>
-GitHub:
+GitHub: https://github.com/swbrummund
