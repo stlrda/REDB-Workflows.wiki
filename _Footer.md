@@ -47,9 +47,9 @@ _Contributor information reflects status as of initial contribution._
     GitHub: https://github.com/KBur90
 
 ### Theodore Moreland
-    Affiliation: Daugherty Business Solutions
-    LinkedIn: https://www.linkedin.com/in/theodore-moreland/
-    GitHub: https://github.com/theodoremoreland
+Affiliation: Daugherty Business Solutions
+LinkedIn: https://www.linkedin.com/in/theodore-moreland/
+GitHub: https://github.com/theodoremoreland
 
 ### Seth Brummund
     Affiliation: Daugherty Business Solutions
