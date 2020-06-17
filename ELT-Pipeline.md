@@ -1,5 +1,7 @@
 **The data pipeline for the Regional Entity Database involves various resources and transformation stages. This wiki page provides an overview of said resources and stages.**
 
+_This page is still a work in progress._
+
 ### The ELT Pipeline features eight key stages:
 1. Gather, decompress, and upload public data into S3 bucket (a.k.a. "Airflow_Workbucket")
 
@@ -20,30 +22,5 @@ Any parcels that exists in "staging_2", but do not exists in "staging_1" are add
 
 ## Below is an image that portrays the entirety of the ELT pipeline.
 <img src="https://github.com/stlrda/REDB-Workflows/blob/theo/development/REDB%20-%20Data%20Pipeline%20Overview.png" height="350">
-
-### Gather, decompress, and upload public data into S3 bucket
-Datasets are downloaded, decompressed, and uploaded by one Python script "transfer_to_s3.py"<br/>
-https://github.com/stlrda/REDB-Workflows/blob/master/scripts/transfer_to_s3.py
-
-The datasets being retrieved are listed @ https://github.com/stlrda/REDB-Workflows/blob/master/resources/redb_source_databases_all-info.csv
-
-
-### Copy data from S3 bucket into REDB's "staging_1" schema
-
-
-### Compare parcels between "staging_1" schema and "staging_2" schema
-
-
-### "staging_2" then becomes an exact copy of "staging_1"
-
-
-### Data in "staging_2" is then appended onto "Core (History)"
-Details on the transformations performed when transferring data from staging_2 to core can be found in the comments of the sql code located in https://github.com/stlrda/REDB-Workflows/tree/master/sql/inserts 
-
-
-### "current" and "dead" flags are updated in "Core (History)"
-
-
-### Tables in "Core (Current)" are updated with tables from "Core (History)"
 
 
