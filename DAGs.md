@@ -4,7 +4,7 @@
 This DAG is designed to run only once. It provides the initial setup for REDB. The DAG executes tasks that achieve the following results:
 * Will create "staging_1", "staging_2", and "core" schemas.
 * Will create table definitions for "core" schema.
-* Will create functions necessary for setup.
+* Will create SQL functions necessary for setup.
 * Will insert data into "core" tables that are necessary for setup.
 
 **REDB_ELT**<br/>
