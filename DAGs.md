@@ -8,7 +8,7 @@ This DAG is designed to run only once. It provides the initial setup for REDB. T
 * Will insert data into "core" tables that are necessary for setup.
 
 **REDB_ELT**<br/>
-This DAG contains all of the workflow's weekly extract, load, and transform tasks. The DAG executes more than 20 tasks, each of which can be grouped into a few categories.
+This DAG contains all of the workflow's weekly extract, load, and transform tasks. The DAG executes more than 20 tasks in sequential order, each of which can be grouped into a few categories.
 * Download data from city resources then upload said data into an S3 bucket.
 * Extract city data from S3 bucket and load into REDB "staging_1".
 * Replace functions necessary for weekly changes to REDB.
