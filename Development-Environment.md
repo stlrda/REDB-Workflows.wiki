@@ -1,7 +1,7 @@
 This page aims to illuminate new contributors on important details concerning how the project has been developed thus far. Various platforms, services, and tools were used including: Docker, Airflow, and AWS. This page will be focusing on setting up and using Airflow via Docker containerization.
 
 Note:\
-`The production environment utilizes an Airflow cluster featuring numerous nodes, each with different responsibilities, whereas the development environments do not. This is a important discrepancy to keep in mind.`
+`The production environment utilizes an Airflow cluster featuring numerous nodes, each with different responsibilities, whereas the development environments do not. This is an important discrepancy to keep in mind.`
 
 ## Directory Tree
 The production directory tree:
