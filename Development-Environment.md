@@ -48,7 +48,7 @@ Check out Docker's "volume" documentation for more details: https://docs.docker.
 
 
 **Note:** We were using **Docker Engine v19.03.8** on a **Windows 10 Pro** machine.<br/>
-**Note:** If running your Docker commands from GitBash, you may experience path issues with the above command. In our experience, GitBash has its own way of interpreting Windows paths. We've encountered a solution. When referencing your local machine in the above Docker command, use a path with the following format: `c:/Users/Username/Directory/Regional-Data-Exchange/REDB` (the key being the lowercase "c", ,the ":" at the beginning, and forward slashes as opposed to backslashes).
+**Note:** If running your Docker commands from GitBash, you may experience path issues with the above command. In our experience, GitBash has its own way of interpreting Windows paths. We've encountered a solution. When referencing your local machine in the above Docker command, use a path with the following format: `c:/Users/Username/Directory/Regional-Data-Exchange/REDB` (the key being the lowercase "c", the ":" at the beginning, and forward slashes as opposed to backslashes).
 
 ### Relaunching Airflow after shutdown
 A new fernet key is generated each time your Airflow container is restarted. This renders anything that was encrypted using the previous fernet key undecryptable. To remedy this, you'll have to recreate anything that used the previous fernet key, a prime example being any Airflow "connections".
