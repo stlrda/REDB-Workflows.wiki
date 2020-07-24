@@ -6,6 +6,11 @@ Affiliation: Regional Data Alliance<br/>
 LinkedIn: https://www.linkedin.com/in/jonleek/<br/>
 GitHub: https://github.com/jonathanleek
 
+### Branson Fox
+Affiliation: Regional Data Alliance<br/>
+LinkedIn: https://www.linkedin.com/in/bransonf/<br/>
+GitHub: https://github.com/bransonf
+
 ### Tracy Sapp
 Affiliation: Daugherty Business Solutions<br/>
 LinkedIn: https://www.linkedin.com/in/tracy-sapp-bb0046a/<br/>
@@ -41,10 +46,6 @@ Affiliation: Regional Data Alliance<br/>
 LinkedIn: https://www.linkedin.com/in/mikeaorlando/<br/>
 GitHub:
 
-### Kevin Burgess
-Affiliation: Daugherty Business Solutions<br/>
-LinkedIn: https://www.linkedin.com/in/kevin-burgess-ab4125b1/<br/>
-GitHub: https://github.com/KBur90
 
 ### Theodore Moreland
 Affiliation: Daugherty Business Solutions<br/>
@@ -55,3 +56,15 @@ GitHub: https://github.com/theodoremoreland
 Affiliation: Daugherty Business Solutions<br/>
 LinkedIn: https://www.linkedin.com/in/seth-brummund-3a5558189/<br/>
 GitHub: https://github.com/swbrummund
+
+### Kevin Burgess
+Affiliation: Daugherty Business Solutions<br/>
+LinkedIn: https://www.linkedin.com/in/kevin-burgess-ab4125b1/<br/>
+GitHub: https://github.com/KBur90
+
+### Abe Peters
+Affiliation: Daugherty Business Solutions<br/>
+LinkedIn: https://www.linkedin.com/in/avram-abe-peters-39160485/<br/>
+GitHub: 
+
+
