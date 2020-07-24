@@ -1,25 +1,17 @@
 ### **An overview of each DAG.**
 
-**CreateCore**<br/>
-`Will create "core" schema in REDB with all tables and table definitions if they don't already exist (tables will be empty).`
+**REDB_Setup**<br/>
+This DAG is designed to run only once. It provides the initial setup for REDB. The DAG executes tasks that achieve the following results:
+* Will create "staging_1", "staging_2", and "core" schemas.
+* Will create table definitions for "core" schema.
+* Will create functions necessary for setup.
+* Will insert data into "core" tables that are necessary for setup.
 
-**CreateParcelTbl** (Deprecated)<br/>
-This DAG is being replaced by "InsertCoreData"
-
-**CreateStaging2Dag**<br/>
-`Will create "staging_2" schema in REDB with all tables and table definitions if they don't already exist (tables will be empty).`
-
-**InsertCoreData**<br/>
-`Will populate each table in REDB's "core" schema.`
-
-**InstallDependencies** (Deprecated)<br/>
-This DAG has been moved to https://github.com/stlrda/Airflow-AdminTools
-
-**SourcesToS3**<br/>
-`Will download, unzip, and upload all data sources into S3.`
-
-**UpdateStaging2Dag**<br/>
-`Updates all tables in "staging_2" schema including "staging_2.dead_parcels".`
-
-**s3ToStaging1**<br/>
-`Will transfer each file in S3 to REDB's "staging_1" schema. Different file types are broken up into separate tasks.`
+**REDB_ELT**<br/>
+This DAG contains all of the workflow's weekly extract, load, and transform tasks. The DAG executes more than 20 tasks, each of which can be grouped into a few categories.
+* Download data from city resources then upload said data into an S3 bucket.
+* Extract city data from S3 bucket and load into REDB "staging_1".
+* Replace functions necessary for weekly changes to REDB.
+* Insert new data into REDB's "core" schema.
+* Update data in REDB's "core" schema, if necessary.
+* Replace data in "staging_2" schema with data from "staging_1" schema.
