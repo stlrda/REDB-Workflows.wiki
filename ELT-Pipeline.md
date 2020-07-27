@@ -1,7 +1,5 @@
 **The data pipeline for the Regional Entity Database involves various resources and transformation stages. This wiki page provides an overview of said resources and stages.**
 
-_This page is still a work in progress._
-
 ### The ELT Pipeline features eight key stages:
 1. Gather, decompress, and upload public data into S3 bucket (a.k.a. "Airflow_Workbucket")
 
@@ -20,6 +18,6 @@ _This page is still a work in progress._
 8. Repeat steps 1-7 on a weekly (tentative) schedule.
 
 ## Below is an image that portrays the entirety of the ELT pipeline.
-<img src="https://github.com/stlrda/REDB-Workflows/blob/kevin/development/docs/REDB%20ELT%20Workflow.jpg" height="550">
+<img src="https://github.com/stlrda/REDB-Workflows/blob/kevin/development/docs/REDB%20ELT%20Workflow.jpg" height="450">
 
 
